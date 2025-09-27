@@ -126,12 +126,12 @@
 ## 📊 GitHub Stats & Continuous Contributions (2020-2025)
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DevAniketIT&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevAniketIT&layout=compact&langs_count=8&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Aniket-Dev-IT&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aniket-Dev-IT&layout=compact&langs_count=8&theme=tokyonight"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DevAniketIT&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aniket-Dev-IT&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
 ### 🔥 5 Years of Consistent Coding
@@ -157,13 +157,13 @@
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DevAniketIT&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Aniket-Dev-IT&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" />
 </div>
 
 ## 📈 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DevAniketIT&theme=tokyo-night&bg_color=1a1b27&color=be90f2&line=626880&point=f8d847&area=true&hide_border=true" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aniket-Dev-IT&theme=tokyo-night&bg_color=1a1b27&color=be90f2&line=626880&point=f8d847&area=true&hide_border=true" alt="GitHub Activity Graph" />
 </div>
 
 ## 🎆 **Enterprise Project Portfolio**
@@ -174,7 +174,7 @@
 <tr>
 <td width="50%">
 
-#### 🚀 [**AndroidZen Pro**](https://github.com/DevAniketIT/androidzen-pro)
+#### 🚀 [**AndroidZen Pro**](https://github.com/Aniket-Dev-IT/androidzen-pro)
 **Enterprise Android Device Management Platform**
 - 📱 **Fleet Management** for 1000+ devices
 - 🔒 **Military-grade security** with compliance auditing
@@ -186,7 +186,7 @@
 </td>
 <td width="50%">
 
-#### 💵 [**Price Monitor System**](https://github.com/DevAniketIT/Price-Monitor-System)
+#### 💵 [**Price Monitor System**](https://github.com/Aniket-Dev-IT/Price-Monitor-System)
 **Intelligent E-commerce Price Tracking**
 - 🔍 **Real-time price monitoring** across platforms
 - 📊 **Advanced analytics** and trend prediction
@@ -200,7 +200,7 @@
 <tr>
 <td width="50%">
 
-#### 🤖 [**AI Automation Portfolio**](https://github.com/DevAniketIT/Ai-automation-portfolio)
+#### 🤖 [**AI Automation Portfolio**](https://github.com/Aniket-Dev-IT/Ai-automation-portfolio)
 **Intelligent Process Automation Suite**
 - 🤖 **Machine Learning** automation workflows
 - 📊 **Data processing** and analysis pipelines
@@ -212,7 +212,7 @@
 </td>
 <td width="50%">
 
-#### 💼 [**Job Application Tracker**](https://github.com/DevAniketIT/fastapi-job-tracker)
+#### 💼 [**Job Application Tracker**](https://github.com/Aniket-Dev-IT/fastapi-job-tracker)
 **Professional Career Management Platform**
 - 📋 **Application lifecycle** management
 - 📊 **Analytics dashboard** with insights
@@ -231,9 +231,9 @@
 
 | 💼 **Portfolio Projects** | 🎆 **Description** | 🔧 **Tech Stack** |
 |---------------------------|---------------------------|-------------------------|
-| [**Portfolio Website**](https://github.com/DevAniketIT/portfolio-website) | Modern responsive portfolio with admin panel | `Python` `Web Development` `Responsive` |
-| [**Aniket Portfolio**](https://github.com/DevAniketIT/aniket-portfolio-) | Full-stack portfolio with job tracking suite | `Python` `FastAPI` `Full-Stack` |
-| [**Job Tracker Suite**](https://github.com/DevAniketIT/job-tracker-suite) | Comprehensive job application management | `Multi-Platform` `Career Tools` |
+| [**Portfolio Website**](https://github.com/Aniket-Dev-IT/portfolio-website) | Modern responsive portfolio with admin panel | `Python` `Web Development` `Responsive` |
+| [**Aniket Portfolio**](https://github.com/Aniket-Dev-IT/aniket-portfolio-) | Full-stack portfolio with job tracking suite | `Python` `FastAPI` `Full-Stack` |
+| [**Job Tracker Suite**](https://github.com/Aniket-Dev-IT/job-tracker-suite) | Comprehensive job application management | `Multi-Platform` `Career Tools` |
 
 </div>
 
@@ -275,20 +275,20 @@ graph LR
 ## 🌟 **GitHub Repository Showcase**
 
 <div align="center">
-  <a href="https://github.com/DevAniketIT/androidzen-pro">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DevAniketIT&repo=androidzen-pro&theme=tokyonight" />
+  <a href="https://github.com/Aniket-Dev-IT/androidzen-pro">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aniket-Dev-IT&repo=androidzen-pro&theme=tokyonight" />
   </a>
-  <a href="https://github.com/DevAniketIT/Price-Monitor-System">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DevAniketIT&repo=Price-Monitor-System&theme=tokyonight" />
+  <a href="https://github.com/Aniket-Dev-IT/Price-Monitor-System">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aniket-Dev-IT&repo=Price-Monitor-System&theme=tokyonight" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/DevAniketIT/Ai-automation-portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DevAniketIT&repo=Ai-automation-portfolio&theme=tokyonight" />
+  <a href="https://github.com/Aniket-Dev-IT/Ai-automation-portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aniket-Dev-IT&repo=Ai-automation-portfolio&theme=tokyonight" />
   </a>
-  <a href="https://github.com/DevAniketIT/fastapi-job-tracker">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DevAniketIT&repo=fastapi-job-tracker&theme=tokyonight" />
+  <a href="https://github.com/Aniket-Dev-IT/fastapi-job-tracker">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Aniket-Dev-IT&repo=fastapi-job-tracker&theme=tokyonight" />
   </a>
 </div>
 
@@ -312,12 +312,12 @@ graph LR
 ## 📈 Coding Activity & Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DevAniketIT&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aniket-Dev-IT&theme=tokyonight" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DevAniketIT&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DevAniketIT&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aniket-Dev-IT&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aniket-Dev-IT&theme=tokyonight" />
 </div>
 
 ## 🏆 Achievement Timeline (2020-2025)
@@ -351,7 +351,7 @@ graph LR
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=DevAniketIT&color=blueviolet&style=flat-square&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=Aniket-Dev-IT&color=blueviolet&style=flat-square&label=Profile+Views" />
   <img src="https://img.shields.io/badge/Since-2020-brightgreen?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Focus-Job_Automation-blue?style=flat-square&logo=robot&logoColor=white" />
   
